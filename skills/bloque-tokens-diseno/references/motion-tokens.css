@@ -1,0 +1,80 @@
+/* ==========================================================================
+   motion-tokens.css
+   Motion tokens for showcase sites: 4 easing curves, 5 durations, staggers,
+   and their `prefers-reduced-motion: reduce` version.
+
+   Source: /home/onii-diego/skills-onii/sintesis/movimiento-y-scroll.md  §8.6
+   (curves and durations), §8.4 (duration ranges), §8.5 (staggers).
+   The origin site of each value is in parentheses. Values tagged [S] are a
+   synthesis/judgement call, NOT measured on a site, and have not been
+   validated on a real project.
+
+   How to use:
+     - Copy this file next to tokens.css (or paste the :root block into it;
+       assets/tokens.css already contains the same block).
+     - In CSS: transition: transform var(--dur-hover) var(--ease-out);
+     - In JS (GSAP): read the values with getComputedStyle, or use the
+       GSAP equivalents listed at the bottom (kept in sync by hand).
+   ========================================================================== */
+
+:root {
+  /* ---- Curves: the 4 that cover >= 90 % of the uses seen in 14 sites ---- */
+  --ease-out:        cubic-bezier(.215, .61, .355, 1);  /* easeOutCubic. Default UI (Locomotive: preloader .9 s, header, modals; SBS; Tao Tajima) */
+  --ease-out-strong: cubic-bezier(.16, 1, .3, 1);       /* easeOutExpo. Reveals and letter rolls (Unseen 1 s; Guillaume loader/titles; Oryzo) */
+  --ease-in-out:     cubic-bezier(.87, 0, .13, 1);      /* easeInOutExpo. Micro-interactions and state/page changes (Unseen .4-1 s; Guillaume radial wave) */
+  --ease-overshoot:  cubic-bezier(.34, 1.56, .64, 1);   /* back-out ~1.7. Pops, letter flip (Oryzo backOut; Unseen loader cube; Tao Tajima list hover) */
+  --ease-linear:     linear;                            /* [S] scrubs tied to scroll position (Guillaume, Summer Afternoon: ease "none") */
+
+  /* ---- Durations: 5 core steps ---- */
+  --dur-micro:   .18s;  /* hover colour/opacity. Observed 0-300 ms, most common 150-200 ms (Oryzo .18 s; Summer Afternoon .15 s; Google Caps .2 s) */
+  --dur-hover:   .4s;   /* hover with movement. Observed 300-600 ms (Unseen .4-.8 s; Tao Tajima .3-.6 s; Guillaume .6 s) */
+  --dur-reveal:  1s;    /* text/UI reveal. Observed 0.8-1.5 s (Guillaume 1 s; p5aholic .9 s; Utsubo 1.2-1.5 s) */
+  --dur-page:    .5s;   /* light page transition. Observed 0.5-3 s; the light end (Locomotive 250+250 ms; Utsubo .6-1 s) */
+  --dur-scene:   2s;    /* scene/3D reveal. Observed 2-4 s (Summer Afternoon 4 s; Homunculus 3-4.5 s) */
+
+  /* ---- Extra duration (not part of the 5 core ones) ---- */
+  --dur-theme:   .3s;   /* data-theme background change (Locomotive: html[data-theme] background-color .3 s) */
+
+  /* ---- Staggers (delay between elements, in seconds) ---- */
+  --stagger-fast: .02s;   /* filters, section blinds (Locomotive filters 20 ms; Junni blinds 20 ms) */
+  --stagger-char: .015s;  /* letter roll / per-character reveals (Utsubo 15 ms; Locomotive preloader 10 ms; Unseen nav 14 ms) */
+  --stagger-line: .045s;  /* text lines in (p5aholic 45 ms in / 25 ms out) */
+  --stagger-item: .1s;    /* bars, cards, list rows (Guillaume 100 ms, +20 ms per row) */
+  --stagger-menu: .15s;   /* menu items (Utsubo 150 ms per item) */
+}
+
+/* ---- Reduced version -----------------------------------------------------
+   The durations drop to .01 s (not 0, so transitionend/animationend still
+   fire) and the staggers go to 0. This only neutralises what reads these
+   tokens. Anything else that moves (parallax, scrub, autoplay video, WebGL
+   loops, smooth scroll) needs its own guard: see bloque-calidad-a11y-rendimiento.
+   Source: movimiento-y-scroll.md §8.6 (durations); the stagger reset is [S].
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-micro:  .01s;
+    --dur-hover:  .01s;
+    --dur-reveal: .01s;
+    --dur-page:   .01s;
+    --dur-scene:  .01s;
+    --dur-theme:  .01s;
+
+    --stagger-fast: 0s;
+    --stagger-char: 0s;
+    --stagger-line: 0s;
+    --stagger-item: 0s;
+    --stagger-menu: 0s;
+  }
+}
+
+/* ---- GSAP equivalents (for JS timelines; keep in sync with the curves) -----
+   --ease-out         -> "power3.out"        (movimiento-y-scroll.md §8.2: power3.out = .215,.61,.355,1)
+   --ease-out-strong  -> "expo.out"          (.16,1,.3,1)
+   --ease-in-out      -> "expo.inOut"        (.87,0,.13,1)
+   --ease-overshoot   -> "back.out(1.7)"     (.34,1.56,.64,1)
+   --ease-linear      -> "none"
+
+   Springs (Motion / react-spring stacks only; Shader, measured):
+   intro { damping: 8, stiffness: 30 }, project { 20, 85 }, mouse { 60, 30 }.
+   Do not add springs to a vanilla/GSAP project: use the curves above.
+   -------------------------------------------------------------------------- */

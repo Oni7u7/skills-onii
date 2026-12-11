@@ -1,0 +1,62 @@
+/* base.css - reset + layout primitives + motion hooks.
+   Colours, type and spacing come ONLY from tokens.css (no literals here). */
+@import url("./tokens.css");
+
+*, *::before, *::after { box-sizing: border-box; }
+img, video, canvas, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+
+/* Lenis hooks (own rules; equivalent to the library's recommended CSS). */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: clip; }
+html:not(.lenis) { scroll-behavior: smooth; }
+
+/* Skip link: first focusable element, visible on focus. */
+.skip-link {
+  position: absolute; inset-block-start: var(--space-3); inset-inline-start: var(--space-3);
+  z-index: 100; padding: var(--space-2) var(--space-4);
+  background: var(--fg); color: var(--bg); text-decoration: none;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+
+.site-header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4);
+  padding: var(--space-4) var(--margin);
+}
+.site-header nav ul { display: flex; gap: var(--space-5); list-style: none; margin: 0; padding: 0; }
+.site-header a { text-decoration: none; }
+.site-header a:hover { text-decoration: underline; }
+
+.toggle {
+  border: 1px solid var(--line); background: transparent; padding: var(--space-2) var(--space-4);
+  border-radius: 999px; cursor: pointer; min-height: 44px;
+}
+.toggle[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+
+.section { padding-block: var(--space-9); }
+.section .grid > * { grid-column: 1 / -1; }
+@media (min-width: 1024px) {
+  .section .grid > .col-8 { grid-column: 1 / span 8; }
+  .section .grid > .col-6 { grid-column: 1 / span 6; }
+}
+
+.card-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gutter);
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+.card-list li { background: var(--surface); padding: var(--space-5); border: 1px solid var(--line); }
+
+.site-footer { padding: var(--space-8) var(--margin); border-top: 1px solid var(--line); }
+
+/* Reveal: hidden state only while JS is ready and motion is allowed.
+   Without JS, with reduced motion, or if the scripts fail to boot (.js-failed) the content is simply visible. */
+html.js:not(.reduced-motion):not(.js-failed) [data-reveal] { opacity: 0; transform: translateY(24px); }
+
+/* One switch for all CSS motion: driven by the html class, not only the media query. */
+.reduced-motion *, .reduced-motion *::before, .reduced-motion *::after {
+  animation-duration: .01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: .01ms !important;
+  scroll-behavior: auto !important;
+}
