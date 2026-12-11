@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="884" viewBox="0 0 1280 884" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" rx="18" fill="#0d0d0f"/>
+<text x="40" y="44" fill="#f2efe8" font-size="20" font-weight="700" letter-spacing="1">PALETAS MEDIDAS · MEASURED PALETTES · 実測カラーパレット</text>
+<text x="40" y="103" fill="#bdb8ad" font-size="17">Locomotive</text>
+<rect x="300.0" y="76" width="150.7" height="44" rx="8" fill="#FFFFFF" stroke="#ffffff22"/>
+<text x="310.0" y="103.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFFFF</text>
+<rect x="456.7" y="76" width="150.7" height="44" rx="8" fill="#000000" stroke="#ffffff22"/>
+<text x="466.7" y="103.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#000000</text>
+<rect x="613.3" y="76" width="150.7" height="44" rx="8" fill="#DA382E" stroke="#ffffff22"/>
+<text x="623.3" y="103.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#DA382E</text>
+<rect x="770.0" y="76" width="150.7" height="44" rx="8" fill="#312DFB" stroke="#ffffff22"/>
+<text x="780.0" y="103.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#312DFB</text>
+<rect x="926.7" y="76" width="150.7" height="44" rx="8" fill="#DC143C" stroke="#ffffff22"/>
+<text x="936.7" y="103.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#DC143C</text>
+<rect x="1083.3" y="76" width="150.7" height="44" rx="8" fill="#F1F1F1" stroke="#ffffff22"/>
+<text x="1093.3" y="103.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F1F1F1</text>
+<text x="40" y="159" fill="#bdb8ad" font-size="17">Unseen Studio</text>
+<rect x="300.0" y="132" width="98.4" height="44" rx="8" fill="#212121" stroke="#ffffff22"/>
+<text x="310.0" y="159.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#212121</text>
+<rect x="404.4" y="132" width="98.4" height="44" rx="8" fill="#efded9" stroke="#ffffff22"/>
+<text x="414.4" y="159.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#EFDED9</text>
+<rect x="508.9" y="132" width="98.4" height="44" rx="8" fill="#f1edeb" stroke="#ffffff22"/>
+<text x="518.9" y="159.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F1EDEB</text>
+<rect x="613.3" y="132" width="98.4" height="44" rx="8" fill="#ffffff" stroke="#ffffff22"/>
+<text x="623.3" y="159.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFFFF</text>
+<rect x="717.8" y="132" width="98.4" height="44" rx="8" fill="#424242" stroke="#ffffff22"/>
+<text x="727.8" y="159.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#424242</text>
+<rect x="822.2" y="132" width="98.4" height="44" rx="8" fill="#d6d6d6" stroke="#ffffff22"/>
+<text x="832.2" y="159.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#D6D6D6</text>
+<rect x="926.7" y="132" width="98.4" height="44" rx="8" fill="#e7e7e7" stroke="#ffffff22"/>
+<text x="936.7" y="159.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#E7E7E7</text>
+<rect x="1031.1" y="132" width="98.4" height="44" rx="8" fill="#cacaca" stroke="#ffffff22"/>
+<text x="1041.1" y="159.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#CACACA</text>
+<rect x="1135.6" y="132" width="98.4" height="44" rx="8" fill="#353535" stroke="#ffffff22"/>
+<text x="1145.6" y="159.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#353535</text>
+<text x="40" y="215" fill="#bdb8ad" font-size="17">Utsubo</text>
+<rect x="300.0" y="188" width="98.4" height="44" rx="8" fill="#000203" stroke="#ffffff22"/>
+<text x="310.0" y="215.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#000203</text>
+<rect x="404.4" y="188" width="98.4" height="44" rx="8" fill="#FAF5F0" stroke="#ffffff22"/>
+<text x="414.4" y="215.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FAF5F0</text>
+<rect x="508.9" y="188" width="98.4" height="44" rx="8" fill="#FCFCFC" stroke="#ffffff22"/>
+<text x="518.9" y="215.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FCFCFC</text>
+<rect x="613.3" y="188" width="98.4" height="44" rx="8" fill="#F9B639" stroke="#ffffff22"/>
+<text x="623.3" y="215.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F9B639</text>
+<rect x="717.8" y="188" width="98.4" height="44" rx="8" fill="#04171F" stroke="#ffffff22"/>
+<text x="727.8" y="215.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#04171F</text>
+<rect x="822.2" y="188" width="98.4" height="44" rx="8" fill="#0C0E16" stroke="#ffffff22"/>
+<text x="832.2" y="215.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#0C0E16</text>
+<rect x="926.7" y="188" width="98.4" height="44" rx="8" fill="#111111" stroke="#ffffff22"/>
+<text x="936.7" y="215.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#111111</text>
+<rect x="1031.1" y="188" width="98.4" height="44" rx="8" fill="#B3B3B3" stroke="#ffffff22"/>
+<text x="1041.1" y="215.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#B3B3B3</text>
+<rect x="1135.6" y="188" width="98.4" height="44" rx="8" fill="#050D11" stroke="#ffffff22"/>
+<text x="1145.6" y="215.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#050D11</text>
+<text x="40" y="271" fill="#bdb8ad" font-size="17">Shader</text>
+<rect x="300.0" y="244" width="98.4" height="44" rx="8" fill="#FCF9F3" stroke="#ffffff22"/>
+<text x="310.0" y="271.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FCF9F3</text>
+<rect x="404.4" y="244" width="98.4" height="44" rx="8" fill="#000000" stroke="#ffffff22"/>
+<text x="414.4" y="271.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#000000</text>
+<rect x="508.9" y="244" width="98.4" height="44" rx="8" fill="#EDE6D3" stroke="#ffffff22"/>
+<text x="518.9" y="271.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#EDE6D3</text>
+<rect x="613.3" y="244" width="98.4" height="44" rx="8" fill="#4D4435" stroke="#ffffff22"/>
+<text x="623.3" y="271.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#4D4435</text>
+<rect x="717.8" y="244" width="98.4" height="44" rx="8" fill="#403A2F" stroke="#ffffff22"/>
+<text x="727.8" y="271.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#403A2F</text>
+<rect x="822.2" y="244" width="98.4" height="44" rx="8" fill="#48439B" stroke="#ffffff22"/>
+<text x="832.2" y="271.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#48439B</text>
+<rect x="926.7" y="244" width="98.4" height="44" rx="8" fill="#2F2B82" stroke="#ffffff22"/>
+<text x="936.7" y="271.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#2F2B82</text>
+<rect x="1031.1" y="244" width="98.4" height="44" rx="8" fill="#171522" stroke="#ffffff22"/>
+<text x="1041.1" y="271.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#171522</text>
+<rect x="1135.6" y="244" width="98.4" height="44" rx="8" fill="#436592" stroke="#ffffff22"/>
+<text x="1145.6" y="271.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#436592</text>
+<text x="40" y="327" fill="#bdb8ad" font-size="17">Junni</text>
+<rect x="300.0" y="300" width="98.4" height="44" rx="8" fill="#1C1D21" stroke="#ffffff22"/>
+<text x="310.0" y="327.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#1C1D21</text>
+<rect x="404.4" y="300" width="98.4" height="44" rx="8" fill="#111111" stroke="#ffffff22"/>
+<text x="414.4" y="327.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#111111</text>
+<rect x="508.9" y="300" width="98.4" height="44" rx="8" fill="#D3FF02" stroke="#ffffff22"/>
+<text x="518.9" y="327.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#D3FF02</text>
+<rect x="613.3" y="300" width="98.4" height="44" rx="8" fill="#DCFF46" stroke="#ffffff22"/>
+<text x="623.3" y="327.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#DCFF46</text>
+<rect x="717.8" y="300" width="98.4" height="44" rx="8" fill="#B8DE16" stroke="#ffffff22"/>
+<text x="727.8" y="327.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#B8DE16</text>
+<rect x="822.2" y="300" width="98.4" height="44" rx="8" fill="#F7F7F7" stroke="#ffffff22"/>
+<text x="832.2" y="327.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F7F7F7</text>
+<rect x="926.7" y="300" width="98.4" height="44" rx="8" fill="#262626" stroke="#ffffff22"/>
+<text x="936.7" y="327.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#262626</text>
+<rect x="1031.1" y="300" width="98.4" height="44" rx="8" fill="#777777" stroke="#ffffff22"/>
+<text x="1041.1" y="327.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#777777</text>
+<rect x="1135.6" y="300" width="98.4" height="44" rx="8" fill="#CCEA4E" stroke="#ffffff22"/>
+<text x="1145.6" y="327.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#CCEA4E</text>
+<text x="40" y="383" fill="#bdb8ad" font-size="17">Homunculus</text>
+<rect x="300.0" y="356" width="98.4" height="44" rx="8" fill="#111111" stroke="#ffffff22"/>
+<text x="310.0" y="383.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#111111</text>
+<rect x="404.4" y="356" width="98.4" height="44" rx="8" fill="#ffffff" stroke="#ffffff22"/>
+<text x="414.4" y="383.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFFFF</text>
+<rect x="508.9" y="356" width="98.4" height="44" rx="8" fill="#e0e0e0" stroke="#ffffff22"/>
+<text x="518.9" y="383.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#E0E0E0</text>
+<rect x="613.3" y="356" width="98.4" height="44" rx="8" fill="#000000" stroke="#ffffff22"/>
+<text x="623.3" y="383.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#000000</text>
+<rect x="717.8" y="356" width="98.4" height="44" rx="8" fill="#dddddd" stroke="#ffffff22"/>
+<text x="727.8" y="383.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#DDDDDD</text>
+<rect x="822.2" y="356" width="98.4" height="44" rx="8" fill="#cccccc" stroke="#ffffff22"/>
+<text x="832.2" y="383.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#CCCCCC</text>
+<rect x="926.7" y="356" width="98.4" height="44" rx="8" fill="#999999" stroke="#ffffff22"/>
+<text x="936.7" y="383.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#999999</text>
+<rect x="1031.1" y="356" width="98.4" height="44" rx="8" fill="#333333" stroke="#ffffff22"/>
+<text x="1041.1" y="383.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#333333</text>
+<rect x="1135.6" y="356" width="98.4" height="44" rx="8" fill="#666666" stroke="#ffffff22"/>
+<text x="1145.6" y="383.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#666666</text>
+<text x="40" y="439" fill="#bdb8ad" font-size="17">KOKUYO</text>
+<rect x="300.0" y="412" width="98.4" height="44" rx="8" fill="#272727" stroke="#ffffff22"/>
+<text x="310.0" y="439.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#272727</text>
+<rect x="404.4" y="412" width="98.4" height="44" rx="8" fill="#666666" stroke="#ffffff22"/>
+<text x="414.4" y="439.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#666666</text>
+<rect x="508.9" y="412" width="98.4" height="44" rx="8" fill="#DEDEDE" stroke="#ffffff22"/>
+<text x="518.9" y="439.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#DEDEDE</text>
+<rect x="613.3" y="412" width="98.4" height="44" rx="8" fill="#CECECE" stroke="#ffffff22"/>
+<text x="623.3" y="439.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#CECECE</text>
+<rect x="717.8" y="412" width="98.4" height="44" rx="8" fill="#EEEEEE" stroke="#ffffff22"/>
+<text x="727.8" y="439.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#EEEEEE</text>
+<rect x="822.2" y="412" width="98.4" height="44" rx="8" fill="#FFFFFF" stroke="#ffffff22"/>
+<text x="832.2" y="439.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFFFF</text>
+<rect x="926.7" y="412" width="98.4" height="44" rx="8" fill="#21CEF9" stroke="#ffffff22"/>
+<text x="936.7" y="439.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#21CEF9</text>
+<rect x="1031.1" y="412" width="98.4" height="44" rx="8" fill="#00C77F" stroke="#ffffff22"/>
+<text x="1041.1" y="439.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#00C77F</text>
+<rect x="1135.6" y="412" width="98.4" height="44" rx="8" fill="#FDACE7" stroke="#ffffff22"/>
+<text x="1145.6" y="439.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FDACE7</text>
+<text x="40" y="495" fill="#bdb8ad" font-size="17">Gboard 帽 (Google)</text>
+<rect x="300.0" y="468" width="98.4" height="44" rx="8" fill="#ffffff" stroke="#ffffff22"/>
+<text x="310.0" y="495.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFFFF</text>
+<rect x="404.4" y="468" width="98.4" height="44" rx="8" fill="#202124" stroke="#ffffff22"/>
+<text x="414.4" y="495.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#202124</text>
+<rect x="508.9" y="468" width="98.4" height="44" rx="8" fill="#5f6368" stroke="#ffffff22"/>
+<text x="518.9" y="495.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#5F6368</text>
+<rect x="613.3" y="468" width="98.4" height="44" rx="8" fill="#1a73e8" stroke="#ffffff22"/>
+<text x="623.3" y="495.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#1A73E8</text>
+<rect x="717.8" y="468" width="98.4" height="44" rx="8" fill="#185abc" stroke="#ffffff22"/>
+<text x="727.8" y="495.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#185ABC</text>
+<rect x="822.2" y="468" width="98.4" height="44" rx="8" fill="#4285f4" stroke="#ffffff22"/>
+<text x="832.2" y="495.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#4285F4</text>
+<rect x="926.7" y="468" width="98.4" height="44" rx="8" fill="#1967d2" stroke="#ffffff22"/>
+<text x="936.7" y="495.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#1967D2</text>
+<rect x="1031.1" y="468" width="98.4" height="44" rx="8" fill="#f1f1f1" stroke="#ffffff22"/>
+<text x="1041.1" y="495.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F1F1F1</text>
+<rect x="1135.6" y="468" width="98.4" height="44" rx="8" fill="#f8f9fa" stroke="#ffffff22"/>
+<text x="1145.6" y="495.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F8F9FA</text>
+<text x="40" y="551" fill="#bdb8ad" font-size="17">Oryzo</text>
+<rect x="300.0" y="524" width="98.4" height="44" rx="8" fill="#100904" stroke="#ffffff22"/>
+<text x="310.0" y="551.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#100904</text>
+<rect x="404.4" y="524" width="98.4" height="44" rx="8" fill="#ffedd7" stroke="#ffffff22"/>
+<text x="414.4" y="551.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFEDD7</text>
+<rect x="508.9" y="524" width="98.4" height="44" rx="8" fill="#dc5000" stroke="#ffffff22"/>
+<text x="518.9" y="551.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#DC5000</text>
+<rect x="613.3" y="524" width="98.4" height="44" rx="8" fill="#382416" stroke="#ffffff22"/>
+<text x="623.3" y="551.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#382416</text>
+<rect x="717.8" y="524" width="98.4" height="44" rx="8" fill="#6c5f51" stroke="#ffffff22"/>
+<text x="727.8" y="551.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#6C5F51</text>
+<rect x="822.2" y="524" width="98.4" height="44" rx="8" fill="#445231" stroke="#ffffff22"/>
+<text x="832.2" y="551.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#445231</text>
+<rect x="926.7" y="524" width="98.4" height="44" rx="8" fill="#5d6c49" stroke="#ffffff22"/>
+<text x="936.7" y="551.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#5D6C49</text>
+<rect x="1031.1" y="524" width="98.4" height="44" rx="8" fill="#f6e0c6" stroke="#ffffff22"/>
+<text x="1041.1" y="551.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F6E0C6</text>
+<rect x="1135.6" y="524" width="98.4" height="44" rx="8" fill="#4b5c3d" stroke="#ffffff22"/>
+<text x="1145.6" y="551.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#4B5C3D</text>
+<text x="40" y="607" fill="#bdb8ad" font-size="17">p5aholic</text>
+<rect x="300.0" y="580" width="98.4" height="44" rx="8" fill="#0F0F0F" stroke="#ffffff22"/>
+<text x="310.0" y="607.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#0F0F0F</text>
+<rect x="404.4" y="580" width="98.4" height="44" rx="8" fill="#FFFFFF" stroke="#ffffff22"/>
+<text x="414.4" y="607.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFFFF</text>
+<rect x="508.9" y="580" width="98.4" height="44" rx="8" fill="#5A5A5A" stroke="#ffffff22"/>
+<text x="518.9" y="607.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#5A5A5A</text>
+<rect x="613.3" y="580" width="98.4" height="44" rx="8" fill="#101010" stroke="#ffffff22"/>
+<text x="623.3" y="607.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#101010</text>
+<rect x="717.8" y="580" width="98.4" height="44" rx="8" fill="#636363" stroke="#ffffff22"/>
+<text x="727.8" y="607.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#636363</text>
+<rect x="822.2" y="580" width="98.4" height="44" rx="8" fill="#646464" stroke="#ffffff22"/>
+<text x="832.2" y="607.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#646464</text>
+<rect x="926.7" y="580" width="98.4" height="44" rx="8" fill="#050D19" stroke="#ffffff22"/>
+<text x="936.7" y="607.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#050D19</text>
+<rect x="1031.1" y="580" width="98.4" height="44" rx="8" fill="#A3B1BF" stroke="#ffffff22"/>
+<text x="1041.1" y="607.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#A3B1BF</text>
+<rect x="1135.6" y="580" width="98.4" height="44" rx="8" fill="#BFA3AA" stroke="#ffffff22"/>
+<text x="1145.6" y="607.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#BFA3AA</text>
+<text x="40" y="663" fill="#bdb8ad" font-size="17">Summer Afternoon</text>
+<rect x="300.0" y="636" width="98.4" height="44" rx="8" fill="#FFFDF8" stroke="#ffffff22"/>
+<text x="310.0" y="663.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFDF8</text>
+<rect x="404.4" y="636" width="98.4" height="44" rx="8" fill="#FFF9EE" stroke="#ffffff22"/>
+<text x="414.4" y="663.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFF9EE</text>
+<rect x="508.9" y="636" width="98.4" height="44" rx="8" fill="#BDBCB8" stroke="#ffffff22"/>
+<text x="518.9" y="663.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#BDBCB8</text>
+<rect x="613.3" y="636" width="98.4" height="44" rx="8" fill="#F9EFDC" stroke="#ffffff22"/>
+<text x="623.3" y="663.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F9EFDC</text>
+<rect x="717.8" y="636" width="98.4" height="44" rx="8" fill="#716C66" stroke="#ffffff22"/>
+<text x="727.8" y="663.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#716C66</text>
+<rect x="822.2" y="636" width="98.4" height="44" rx="8" fill="#F9F2E4" stroke="#ffffff22"/>
+<text x="832.2" y="663.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F9F2E4</text>
+<rect x="926.7" y="636" width="98.4" height="44" rx="8" fill="#BAB3A5" stroke="#ffffff22"/>
+<text x="936.7" y="663.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#BAB3A5</text>
+<rect x="1031.1" y="636" width="98.4" height="44" rx="8" fill="#FFF6E3" stroke="#ffffff22"/>
+<text x="1041.1" y="663.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFF6E3</text>
+<rect x="1135.6" y="636" width="98.4" height="44" rx="8" fill="#B5A997" stroke="#ffffff22"/>
+<text x="1145.6" y="663.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#B5A997</text>
+<text x="40" y="719" fill="#bdb8ad" font-size="17">SBS Story Line</text>
+<rect x="300.0" y="692" width="111.5" height="44" rx="8" fill="#F9F9F9" stroke="#ffffff22"/>
+<text x="310.0" y="719.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#F9F9F9</text>
+<rect x="417.5" y="692" width="111.5" height="44" rx="8" fill="#FFFFFF" stroke="#ffffff22"/>
+<text x="427.5" y="719.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFFFF</text>
+<rect x="535.0" y="692" width="111.5" height="44" rx="8" fill="#000000" stroke="#ffffff22"/>
+<text x="545.0" y="719.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#000000</text>
+<rect x="652.5" y="692" width="111.5" height="44" rx="8" fill="#AD0000" stroke="#ffffff22"/>
+<text x="662.5" y="719.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#AD0000</text>
+<rect x="770.0" y="692" width="111.5" height="44" rx="8" fill="#EFEFEF" stroke="#ffffff22"/>
+<text x="780.0" y="719.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#EFEFEF</text>
+<rect x="887.5" y="692" width="111.5" height="44" rx="8" fill="#6894AB" stroke="#ffffff22"/>
+<text x="897.5" y="719.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#6894AB</text>
+<rect x="1005.0" y="692" width="111.5" height="44" rx="8" fill="#FFAE00" stroke="#ffffff22"/>
+<text x="1015.0" y="719.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFAE00</text>
+<rect x="1122.5" y="692" width="111.5" height="44" rx="8" fill="#FAEBAF" stroke="#ffffff22"/>
+<text x="1132.5" y="719.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FAEBAF</text>
+<text x="40" y="775" fill="#bdb8ad" font-size="17">Guillaume Gouessan</text>
+<rect x="300.0" y="748" width="98.4" height="44" rx="8" fill="#19252B" stroke="#ffffff22"/>
+<text x="310.0" y="775.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#19252B</text>
+<rect x="404.4" y="748" width="98.4" height="44" rx="8" fill="#22333D" stroke="#ffffff22"/>
+<text x="414.4" y="775.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#22333D</text>
+<rect x="508.9" y="748" width="98.4" height="44" rx="8" fill="#FFFFFF" stroke="#ffffff22"/>
+<text x="518.9" y="775.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFFFF</text>
+<rect x="613.3" y="748" width="98.4" height="44" rx="8" fill="#708896" stroke="#ffffff22"/>
+<text x="623.3" y="775.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#708896</text>
+<rect x="717.8" y="748" width="98.4" height="44" rx="8" fill="#969696" stroke="#ffffff22"/>
+<text x="727.8" y="775.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#969696</text>
+<rect x="822.2" y="748" width="98.4" height="44" rx="8" fill="#FF6C6A" stroke="#ffffff22"/>
+<text x="832.2" y="775.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FF6C6A</text>
+<rect x="926.7" y="748" width="98.4" height="44" rx="8" fill="#384750" stroke="#ffffff22"/>
+<text x="936.7" y="775.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#384750</text>
+<rect x="1031.1" y="748" width="98.4" height="44" rx="8" fill="#151F25" stroke="#ffffff22"/>
+<text x="1041.1" y="775.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#151F25</text>
+<rect x="1135.6" y="748" width="98.4" height="44" rx="8" fill="#33444E" stroke="#ffffff22"/>
+<text x="1145.6" y="775.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#33444E</text>
+<text x="40" y="831" fill="#bdb8ad" font-size="17">Tao Tajima</text>
+<rect x="300.0" y="804" width="307.3" height="44" rx="8" fill="#000000" stroke="#ffffff22"/>
+<text x="310.0" y="831.0" fill="#f5f5f5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#000000</text>
+<rect x="613.3" y="804" width="307.3" height="44" rx="8" fill="#ffffff" stroke="#ffffff22"/>
+<text x="623.3" y="831.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#FFFFFF</text>
+<rect x="926.7" y="804" width="307.3" height="44" rx="8" fill="#eeeeee" stroke="#ffffff22"/>
+<text x="936.7" y="831.0" fill="#111" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">#EEEEEE</text>
+</svg>

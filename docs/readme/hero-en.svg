@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
+<defs>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .09 0"/></filter>
+ <radialGradient id="g0"><stop offset="0" stop-color="#48439B" stop-opacity=".95"/><stop offset="1" stop-color="#48439B" stop-opacity="0"/></radialGradient><radialGradient id="g1"><stop offset="0" stop-color="#dc5000" stop-opacity=".8"/><stop offset="1" stop-color="#dc5000" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop offset="0" stop-color="#D3FF02" stop-opacity=".45"/><stop offset="1" stop-color="#D3FF02" stop-opacity="0"/></radialGradient><radialGradient id="g3"><stop offset="0" stop-color="#FDACE7" stop-opacity=".5"/><stop offset="1" stop-color="#FDACE7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#f4f1ea"/><stop offset=".55" stop-color="#f4f1ea"/><stop offset="1" stop-color="#D3FF02"/></linearGradient>
+ <clipPath id="c"><rect width="1280" height="460" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+ <rect width="1280" height="460" fill="#0a0a0b"/>
+ <g opacity=".9">
+  <circle r="340" fill="url(#g0)"><animate attributeName="cx" values="980;1120;900;980" dur="18s" repeatCount="indefinite"/><animate attributeName="cy" values="110;220;300;110" dur="18s" repeatCount="indefinite"/></circle>
+  <circle r="280" fill="url(#g1)"><animate attributeName="cx" values="1150;960;1060;1150" dur="22s" repeatCount="indefinite"/><animate attributeName="cy" values="330;260;120;330" dur="22s" repeatCount="indefinite"/></circle>
+  <circle r="220" fill="url(#g2)"><animate attributeName="cx" values="860;1000;1180;860" dur="26s" repeatCount="indefinite"/><animate attributeName="cy" values="380;140;260;380" dur="26s" repeatCount="indefinite"/></circle>
+  <circle r="240" fill="url(#g3)"><animate attributeName="cx" values="1060;880;1000;1060" dur="20s" repeatCount="indefinite"/><animate attributeName="cy" values="60;180;360;60" dur="20s" repeatCount="indefinite"/></circle>
+ </g>
+ <rect width="1280" height="460" filter="url(#grain)"/>
+ <g stroke="#f4f1ea" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 4" fill="none">
+  <line x1="56" y1="70" x2="1224" y2="70"/><line x1="56" y1="356" x2="1224" y2="356"/>
+ </g>
+ <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f4f1ea" fill-opacity=".7" letter-spacing="2">
+  <text x="56" y="56">SKILLS-ONII / 2026</text>
+  <text x="1224" y="56" text-anchor="end">14 SITES · 4 CATEGORIES · 6 SYNTHESES · 4 SKILLS</text>
+ </g>
+ <text x="52" y="210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="800" font-size="132" letter-spacing="-6" fill="url(#t)">skills-onii<animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/></text>
+ <g font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" fill="#f4f1ea">
+  <text x="58" y="262" font-size="26" font-weight="600">Del esqueleto a la piel <tspan fill-opacity=".45">·</tspan> From skeleton to skin <tspan fill-opacity=".45">·</tspan> 骨格から皮膚まで</text>
+  <text x="58" y="300" font-size="17" fill-opacity=".72">14 Awwwards-level sites dissected: layout, type, color, motion, scroll, WebGL 14 sitios nivel Awwwards disecados: layout, tipografía, color, motion, scroll, WebGL y shaders → skills para Claude Codeamp; shaders → skills for Claude Code</text>
+ </g>
+ <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#f4f1ea" fill-opacity=".85" letter-spacing="1">
+  <g><animateTransform attributeName="transform" type="translate" from="0 0" to="-1680 0" dur="40s" repeatCount="indefinite"/>
+   <text x="56" y="404">Locomotive   ✦   Unseen Studio   ✦   Utsubo   ✦   Shader   ✦   Junni   ✦   Homunculus   ✦   KOKUYO   ✦   Gboard 帽 (Google)   ✦   Oryzo   ✦   p5aholic   ✦   Summer Afternoon   ✦   SBS Story Line   ✦   Guillaume Gouessan   ✦   Tao Tajima   ✦   Locomotive   ✦   Unseen Studio   ✦   Utsubo   ✦   Shader   ✦   Junni   ✦   Homunculus   ✦   KOKUYO   ✦   Gboard 帽 (Google)   ✦   Oryzo   ✦   p5aholic   ✦   Summer Afternoon   ✦   SBS Story Line   ✦   Guillaume Gouessan   ✦   Tao Tajima</text>
+  </g>
+ </g>
+</g>
+</svg>
